@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-payment-ds",
-  "version": "4.0.16",
+  "version": "4.0.17",
   "type": "library",
   "license": "MIT",
   "description": "The interface of symfony-payment: the payment step, the return page, the payer's payments and their administration",
@@ -26,7 +26,7 @@
     "wexample/symfony-loader": ">=30.0.0",
     "wexample/symfony-design-system": ">=54.0.0",
     "wexample/symfony-api": ">=23.0.0",
-    "wexample/symfony-forms": ">=19.0.0",
+    "wexample/symfony-forms": ">=20.0.0",
     "wexample/symfony-money": ">=9.0.0",
     "wexample/symfony-payment": ">=7.0.0"
   },
