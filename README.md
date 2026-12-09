@@ -1,6 +1,6 @@
 # symfony-payment-ds
 
-Version: 4.0.19
+Version: 4.0.20
 
 The interface of symfony-payment: the payment step, the return page, the payer's payments and their administration
 
